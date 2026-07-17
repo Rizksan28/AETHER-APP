@@ -1,0 +1,865 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AETHER - Wellness You Can Wear</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- FontAwesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <!-- Style Sheets -->
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/home.css">
+  <link rel="stylesheet" href="css/scent.css">
+  <link rel="stylesheet" href="css/discovery.css">
+  <link rel="stylesheet" href="css/circle.css">
+</head>
+
+<body>
+
+  <!-- Main Viewport Container -->
+  <div class="app-viewport">
+
+    <!-- SCREEN 1: Splash Screen -->
+    <div class="screen active" id="screen-splash">
+      <div class="splash-logo-container">
+        <img src="assets/logo 2.png" alt="Aether Logo" class="splash-logo">
+        <h1 class="brand-title">AETHER</h1>
+      </div>
+      <div class="splash-tagline-container">
+        <p class="brand-tagline">Where Neuroscience Meet Fine<br>Jewelry</p>
+      </div>
+    </div>
+
+    <!-- SCREEN 2: Onboarding Slider -->
+    <div class="screen" id="screen-onboarding">
+      <div class="onboarding-slider">
+        <!-- Slides Container -->
+        <div class="slides-container" id="slides-container">
+          <!-- Slide 1 -->
+          <div class="slide">
+            <div class="slide-image square-card">
+              <img src="assets/section 1.png" alt="Wellness You Can Wear" style="width: 100%; height: 100%; max-width: 100%; max-height: 100%; object-fit: cover; border-radius: 32px; box-shadow: 0px 8px 24px rgba(63, 99, 247, 0.12);">
+            </div>
+            <h2>Wellness You Can Wear</h2>
+            <p>AETHER is the world's first smart jewelry that monitors your biometrics and responds with therapeutic scents in real-time.</p>
+          </div>
+          <!-- Slide 2 -->
+          <div class="slide">
+            <div class="slide-image flex-center square-card">
+              <img src="assets/section 2.png" alt="AI-Powered Scent Control" style="width: 100%; height: 100%; max-width: 100%; max-height: 100%; object-fit: cover; border-radius: 32px; box-shadow: 0px 8px 24px rgba(63, 99, 247, 0.12);">
+            </div>
+            <h2>AI-Powered Scent Control</h2>
+            <p>Our Emotion AI detects stress, fatigue, and mood shifts – then automatically delivers the right fragrance to restore your balance.</p>
+          </div>
+          <!-- Slide 3 -->
+          <div class="slide">
+            <div class="slide-image pad-top">
+              <!-- Progress Card mockup -->
+              <div class="mockup-card progress-mock">
+                <div class="mock-card-title">YOUR PROGRESS <span class="pull-right">0/3 done</span></div>
+                <div class="mock-item"><i class="fa-solid fa-circle-check color-blue"></i> Daily Quests <div class="prog-bar"><span style="width:70%"></span></div></div>
+                <div class="mock-item"><i class="fa-solid fa-rotate color-green"></i> Refill AETHER Case <span class="pull-right badge-small">streak: 7 days</span></div>
+                <div class="mock-item"><i class="fa-solid fa-spray-can color-purple"></i> Total Usage <span class="pull-right">142 sprays</span></div>
+              </div>
+              <div class="pill-group">
+                <span class="pill-tag"><i class="fa-solid fa-percent"></i> Discounts</span>
+                <span class="pill-tag"><i class="fa-solid fa-gift"></i> Giveaways</span>
+                <span class="pill-tag"><i class="fa-solid fa-tags"></i> Promos</span>
+                <span class="pill-tag"><i class="fa-solid fa-award"></i> Badges</span>
+                <span class="pill-tag"><i class="fa-solid fa-coins"></i> Points</span>
+              </div>
+            </div>
+            <h2>Earn Points & Unlock Rewards</h2>
+            <p>Complete daily quests, maintain streaks, and rack up points to unlock exclusive discounts, giveaways, and wellness gear.</p>
+          </div>
+          <!-- Slide 4 -->
+          <div class="slide">
+            <div class="slide-image pad-top">
+              <!-- Community Mockup -->
+              <div class="mockup-card news-mock">
+                <div class="mock-card-title">AETHER NEWS <span class="pull-right text-link">See all +</span></div>
+                <div class="news-item">
+                  <div class="news-img" style="background-image: url('assets/onboarding1.png')"></div>
+                  <div class="news-text">
+                    <span class="news-tag">New Drop</span>
+                    <h4>AETHER x Maison Margiela Collab</h4>
+                  </div>
+                </div>
+                <div class="news-item">
+                  <div class="news-img" style="background-image: url('assets/onboarding1.png')"></div>
+                  <div class="news-text">
+                    <span class="news-tag">Update</span>
+                    <h4>Emotion AI v3.0 releases cortisol metrics</h4>
+                  </div>
+                </div>
+              </div>
+              <div class="stats-row">
+                <div class="stat-col"><strong>50K+</strong><p>Members</p></div>
+                <div class="stat-col"><strong>125</strong><p>Countries</p></div>
+                <div class="stat-col"><strong>4.9★</strong><p>Rating</p></div>
+              </div>
+            </div>
+            <h2>Join Our Global Community</h2>
+            <p>Connect with 50,000+ AETHER members worldwide. Stay updated with the latest drops, collabs, and AI wellness advancements.</p>
+          </div>
+        </div>
+
+        <!-- Indicators -->
+        <div class="slider-indicators" id="slider-indicators">
+          <span class="indicator active"></span>
+          <span class="indicator"></span>
+          <span class="indicator"></span>
+          <span class="indicator"></span>
+        </div>
+
+        <!-- Actions -->
+        <div class="onboarding-actions">
+          <button class="btn btn-primary" id="btn-onboarding-continue">Continue</button>
+          <div class="alt-action">
+            Already have an account? <span class="text-link" id="link-onboarding-signin">sign in</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SCREEN 3: Create Account (Register) -->
+    <div class="screen" id="screen-register">
+      <div class="auth-container">
+        <h2 class="auth-title">Create account</h2>
+        <p class="auth-subtitle">Join the AETHER wellness community</p>
+
+        <form class="auth-form" id="register-form">
+          <div class="input-group">
+            <label><i class="fa-regular fa-user"></i></label>
+            <input type="text" id="reg-name" placeholder="Full Name" required>
+          </div>
+          <div class="input-group">
+            <label><i class="fa-regular fa-envelope"></i></label>
+            <input type="email" id="reg-email" placeholder="Email Address" required>
+          </div>
+          <div class="input-group">
+            <label><i class="fa-solid fa-lock"></i></label>
+            <input type="password" id="reg-password" placeholder="Min. 8 characters" minlength="8" required>
+            <span class="toggle-password"><i class="fa-regular fa-eye-slash"></i></span>
+          </div>
+          <div class="input-group">
+            <label><i class="fa-solid fa-lock"></i></label>
+            <input type="password" id="reg-confirm" placeholder="Re-enter password" required>
+            <span class="toggle-password"><i class="fa-regular fa-eye-slash"></i></span>
+          </div>
+
+          <div class="terms-agreement">
+            <label class="checkbox-container">
+              <input type="checkbox" id="reg-agree" required>
+              <span class="checkmark"></span>
+              I agree to the <span class="text-link">Terms of Service</span> and <span class="text-link">Privacy Policy</span>, including biometric data collection for wellness features.
+            </label>
+          </div>
+
+          <div class="error-msg" id="register-error"></div>
+
+          <button type="submit" class="btn btn-primary">Create Account</button>
+        </form>
+
+        <div class="auth-footer">
+          Already have an account? <span class="text-link" id="link-register-signin">Sign in</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- SCREEN 4: Sign In (Login) -->
+    <div class="screen" id="screen-login">
+      <div class="auth-container">
+        <div class="back-btn" id="btn-login-back"><i class="fa-solid fa-arrow-left"></i></div>
+        <div class="brand-mini-logo">AETHER</div>
+        
+        <h2 class="auth-title">Welcome back</h2>
+        <p class="auth-subtitle">Sign in to your AETHER account</p>
+
+        <div class="oauth-buttons">
+          <button class="btn btn-oauth"><i class="fa-brands fa-google color-red"></i> Google</button>
+          <button class="btn btn-oauth"><i class="fa-brands fa-apple"></i> Apple</button>
+        </div>
+
+        <div class="divider-text">or continue with email</div>
+
+        <form class="auth-form" id="login-form">
+          <div class="input-group">
+            <label><i class="fa-regular fa-envelope"></i></label>
+            <input type="email" id="login-email" placeholder="Email Address" required>
+          </div>
+          <div class="input-group">
+            <label><i class="fa-solid fa-lock"></i></label>
+            <input type="password" id="login-password" placeholder="Password" required>
+            <span class="toggle-password"><i class="fa-regular fa-eye-slash"></i></span>
+          </div>
+
+          <div class="forgot-pwd text-link">Forgot password?</div>
+
+          <div class="error-msg" id="login-error"></div>
+
+          <button type="submit" class="btn btn-primary">Sign In</button>
+        </form>
+
+        <div class="auth-footer">
+          Don't have an account? <span class="text-link" id="link-login-register">Create one</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- MAIN PAGES CONTAINER (NAVIGABLE VIA TAB BAR) -->
+    <div class="main-layout" id="main-layout" style="display: none;">
+      
+      <!-- Figma Style Main Header (Shifted Up) -->
+      <div style="width: 100%; height: 30px; padding-top: 6px; padding-bottom: 6px; left: 0; top: 15px; position: absolute; background: rgba(255, 255, 255, 0); border-bottom: 1px rgba(0, 0, 0, 0.05) solid; justify-content: center; align-items: center; display: inline-flex; z-index: 999; box-sizing: border-box;">
+
+        <!-- Dynamic Header Back Button -->
+        <div class="header-back" id="header-back-btn" style="display:none; position: absolute; left: 16px; top: 6px; cursor: pointer; color: #3F63F7;">
+          <i class="fa-solid fa-chevron-left"></i>
+        </div>
+        <!-- Dynamic Header Title -->
+        <div id="header-title-text" style="color: #3F63F7; font-size: 12px; font-family: DM Sans; font-weight: 700; line-height: 16px; letter-spacing: 3.60px; text-transform: uppercase;">AETHER</div>
+        <!-- Bell Icon / Action Button -->
+        <div class="header-right" style="position: absolute; right: 16px; top: 6px; cursor: pointer; color: #1A1A1A;">
+          <i class="fa-regular fa-bell"></i>
+        </div>
+      </div>
+
+      <!-- Page 1: Home Dashboard -->
+      <div class="page active" id="page-home">
+        <div style="width: 100%; min-height: 860px; position: relative; padding-bottom: 80px; box-sizing: border-box;">
+
+          <!-- Welcome Section -->
+          <div style="left: 16px; top: 50px; position: absolute; color: #1A1A1A; font-size: 24px; font-family: Inter; font-weight: 500; line-height: 32px; word-wrap: break-word">
+            Welcome back, <span id="user-display-name">Alex</span>
+          </div>
+          <div style="width: 208.11px; height: 20.01px; left: 16px; top: 80px; position: absolute; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+            <div style="color: #6B7280; font-size: 14px; font-family: Inter; font-weight: 400; line-height: 20px; word-wrap: break-word">Your wellness sanctuary awaits</div>
+          </div>
+          
+          <!-- Connected Status Badge -->
+          <div style="width: 99.66px; height: 30.39px; padding-left: 12px; padding-right: 12px; padding-top: 6px; padding-bottom: 6px; left: 277px; top: 62px; position: absolute; background: rgba(63, 99, 247, 0.10); border-radius: 40265300px; outline: 1.20px rgba(63, 99, 247, 0.30) solid; outline-offset: -1.20px; justify-content: flex-start; align-items: center; gap: 7.99px; display: inline-flex">
+            <div style="width: 7.99px; height: 7.99px; position: relative; opacity: 0.56; background: #3F63F7; border-radius: 40265300px"></div>
+            <div style="width: 57.28px; height: 15.99px; position: relative">
+              <div style="left: 0px; top: -1.20px; position: absolute; color: #3F63F7; font-size: 12px; font-family: Inter; font-weight: 400; line-height: 16px; word-wrap: break-word" id="device-status-text">Connected</div>
+            </div>
+          </div>
+
+          <!-- Device Status Card -->
+          <div style="width: 363px; height: 269px; left: 15px; top: 105px; position: absolute; background: white; box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.25); border-radius: 20px; border: 1.20px rgba(0, 0, 0, 0.08) solid"></div>
+          <!-- Device Image Backdrop -->
+          <div style="width: 142px; height: 153px; left: 41px; top: 150px; position: absolute; background: linear-gradient(180deg, #2C2A2A 0%, rgba(63, 99, 247, 0.24) 100%); border-radius: 5px"></div>
+          <div style="width: 328.42px; left: 28px; top: 118px; position: absolute; color: #6B7280; font-size: 14px; font-family: Inter; font-weight: 500; line-height: 20px; word-wrap: break-word">Device Status</div>
+          <!-- Product image from folder -->
+          <img style="width: 118px; height: 147px; left: 53px; top: 153px; position: absolute" src="assets/gambar device.png" alt="Aether Pendant" />
+
+          <!-- Dynamic Info Rows -->
+          <!-- Row 1: Device Name -->
+          <div style="width: 154px; height: 45px; left: 195px; top: 153px; position: absolute; background: white; box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.06); border-radius: 6px; border: 0.50px rgba(0, 0, 0, 0.11) solid"></div>
+          <div style="left: 240px; top: 157px; position: absolute; color: #3F63F7; font-size: 13px; font-family: Inter; font-weight: 400; line-height: 12px; word-wrap: break-word">
+            Aether Necklace <br/><span id="device-display-name">Athena</span>
+          </div>
+          <!-- Row 2: Battery -->
+          <div style="width: 154px; height: 45px; left: 195px; top: 204px; position: absolute; background: white; box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.06); border-radius: 6px; border: 0.50px rgba(0, 0, 0, 0.11) solid"></div>
+          <!-- Row 3: Active Scent -->
+          <div style="width: 154px; height: 45px; left: 196px; top: 256px; position: absolute; background: white; box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.06); border-radius: 6px; border: 0.50px rgba(0, 0, 0, 0.11) solid"></div>
+
+          <!-- Icons on top of rows -->
+          <div style="width: 30px; height: 30px; left: 201px; top: 161px; position: absolute; background: linear-gradient(135deg, #3F63F7 0%, #3B5FF1 7%, #375BEA 14%, #3356E4 21%, #2E52DE 29%, #2A4ED8 36%, #264AD1 43%, #2246CB 50%, #1E42C5 57%, #1A3DBF 64%, #1539B9 71%, #1135B3 79%, #0C31AD 86%, #072CA7 93%, #0328A1 100%); border-radius: 40265300px; display: flex; align-items: center; justify-content: center;">
+            <img style="width: 23px; height: 25px; object-fit: contain;" src="assets/icon device.png" alt="Device Icon" />
+          </div>
+          <div style="width: 30px; height: 30px; left: 201px; top: 212px; position: absolute; background: linear-gradient(135deg, #3F63F7 0%, #3B5FF1 7%, #375BEA 14%, #3356E4 21%, #2E52DE 29%, #2A4ED8 36%, #264AD1 43%, #2246CB 50%, #1E42C5 57%, #1A3DBF 64%, #1539B9 71%, #1135B3 79%, #0C31AD 86%, #072CA7 93%, #0328A1 100%); border-radius: 40265300px; display: flex; align-items: center; justify-content: center; color: white;">
+            <i class="fa-solid fa-battery-full" id="device-battery-icon" style="font-size: 14px;"></i>
+          </div>
+          <div style="width: 30px; height: 30px; left: 201px; top: 263px; position: absolute; background: linear-gradient(135deg, #3F63F7 0%, #3B5FF1 7%, #375BEA 14%, #3356E4 21%, #2E52DE 29%, #2A4ED8 36%, #264AD1 43%, #2246CB 50%, #1E42C5 57%, #1A3DBF 64%, #1539B9 71%, #1135B3 79%, #0C31AD 86%, #072CA7 93%, #0328A1 100%); border-radius: 40265300px; justify-content: center; align-items: center; display: inline-flex; color: white;">
+            <i class="fa-solid fa-droplet" style="font-size: 14px;"></i>
+          </div>
+
+          <!-- Dynamic Values -->
+          <div style="left: 240px; top: 205px; position: absolute; color: #3F63F7; font-size: 20px; font-family: Inter; font-weight: 400; line-height: 28px; word-wrap: break-word" id="device-battery-text">100%</div>
+          <div style="width: 48.69px; height: 15.99px; left: 240px; top: 232.99px; position: absolute">
+            <div style="left: 2.81px; top: -4.50px; position: absolute; color: #6B7280; font-size: 10px; font-family: Inter; font-weight: 400; line-height: 16px; word-wrap: break-word">Battery</div>
+          </div>
+          <div style="left: 240px; top: 180px; position: absolute; color: #6B7280; font-size: 10px; font-family: Inter; font-weight: 400; line-height: 16px; word-wrap: break-word">Device</div>
+          <div style="left: 240.19px; top: 257px; position: absolute; color: #3F63F7; font-size: 15px; font-family: Inter; font-weight: 400; line-height: 28px; word-wrap: break-word" id="device-scent-text">Lavender</div>
+          <div style="left: 240px; top: 277.49px; position: absolute; color: #6B7280; font-size: 10px; font-family: Inter; font-weight: 400; line-height: 16px; word-wrap: break-word; cursor: pointer;" class="scent-selector-trigger">Change Scent</div>
+
+          <!-- Spray Now Button -->
+          <div style="width: 320.44px; height: 36px; left: 36px; top: 312px; position: absolute; background: linear-gradient(90deg, #3F63F7 0%, #3B5FF1 7%, #375BEA 14%, #3356E4 21%, #2E52DE 29%, #2A4ED8 36%, #264AD1 43%, #2246CB 50%, #1E42C5 57%, #1A3DBF 64%, #1539B9 71%, #1135B3 79%, #0C31AD 86%, #072CA7 93%, #0328A1 100%); box-shadow: 0px 4px 12px rgba(63, 99, 247, 0.25); border-radius: 14px; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 8px;" id="btn-spray-now">
+            <i class="fa-solid fa-wind" style="color: white; font-size: 13px;"></i>
+            <div style="text-align: center; color: white; font-size: 14px; font-family: Inter; font-weight: 500; line-height: 20px; word-wrap: break-word">Spray Now</div>
+          </div>
+
+          <!-- Biometrics Card -->
+          <div style="width: 363px; height: 391px; left: 15px; top: 384px; position: absolute; background: white; box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.08); overflow: hidden; border-radius: 20px; border: 1.20px rgba(0, 0, 0, 0.08) solid; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+            <div style="width: 360.41px; flex: 1 1 0; position: relative">
+              <div style="width: 320.44px; height: 43.99px; left: 19.99px; top: 20px; position: absolute; justify-content: space-between; align-items: center; display: inline-flex">
+                <div style="justify-content: flex-start; align-items: center; gap: 10px; display: flex">
+                  <!-- Biometrics Pulse Icon -->
+                  <div style="width: 39.99px; height: 39.99px; background: linear-gradient(135deg, #3F63F7 0%, #3B5FF1 7%, #375BEA 14%, #3356E4 21%, #2E52DE 29%, #2A4ED8 36%, #264AD1 43%, #2246CB 50%, #1E42C5 57%, #1A3DBF 64%, #1539B9 71%, #1135B3 79%, #0C31AD 86%, #072CA7 93%, #0328A1 100%); border-radius: 50%; justify-content: center; align-items: center; display: flex; color: white;">
+                    <i class="fa-solid fa-wave-square" style="font-size: 16px;"></i>
+                  </div>
+                  <!-- Standard text container layout -->
+                  <div style="display: flex; flex-direction: column; justify-content: center; gap: 2px;">
+                    <span style="color: #6B7280; font-size: 12px; font-family: Inter; font-weight: 400; line-height: 1.2; white-space: nowrap;">Real-time Status</span>
+                    <span style="color: #1A1A1A; font-size: 18px; font-family: Inter; font-weight: 500; line-height: 1.2; white-space: nowrap;">Biometrics</span>
+                  </div>
+                </div>
+                <!-- Calm Mode Badge capsule (dynamic width and height) -->
+                <div style="padding: 4px 12px; background: linear-gradient(90deg, #3F63F7 0%, #3B5FF1 7%, #375BEA 14%, #3356E4 21%, #2E52DE 29%, #2A4ED8 36%, #264AD1 43%, #2246CB 50%, #1E42C5 57%, #1A3DBF 64%, #1539B9 71%, #1135B3 79%, #0C31AD 86%, #072CA7 93%, #0328A1 100%); border-radius: 14px; justify-content: center; align-items: center; display: flex;" id="biometrics-state">
+                  <div style="color: white; font-size: 12px; font-family: Inter; font-weight: 500; line-height: 1.2; white-space: nowrap;">Calm Mode</div>
+                </div>
+              </div>
+
+              <!-- Interactive Chart Container -->
+              <div style="width: 320px; height: 200px; left: 20px; top: 85px; position: absolute;">
+                <canvas id="realtimeStressChart" style="width: 100%; height: 100%;"></canvas>
+              </div>
+
+              <!-- Biometrics Details Footer -->
+              <div style="width: 320.44px; height: 61.16px; padding-top: 8px; padding-left: 37.95px; padding-right: 37.95px; left: 19.99px; top: 300px; position: absolute; border-top: 1.20px rgba(0, 0, 0, 0.08) solid; justify-content: space-between; align-items: center; display: inline-flex">
+                <!-- Stat 1: Heart Rate -->
+                <div style="width: 45.86px; height: 51.97px; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 3.99px; display: inline-flex">
+                  <div style="align-self: stretch; height: 31.99px; justify-content: center; align-items: center; gap: 6px; display: inline-flex">
+                    <div style="width: 15.99px; height: 15.99px; position: relative; overflow: hidden; color: #3F63F7; display: flex; align-items: center; justify-content: center;">
+                      <i class="fa-solid fa-heart animate-heartbeat" style="font-size: 14px;"></i>
+                    </div>
+                    <div style="width: 25.87px; height: 31.99px; position: relative">
+                      <div style="left: -2px; top: -3.20px; position: absolute; text-align: center; color: #1A1A1A; font-size: 24px; font-family: Inter; font-weight: 400; line-height: 32px; word-wrap: break-word" id="bio-heartrate">68</div>
+                    </div>
+                  </div>
+                  <div style="align-self: stretch; height: 15.99px; position: relative">
+                    <div style="left: 9.74px; top: -1.20px; position: absolute; text-align: center; color: #6B7280; font-size: 12px; font-family: Inter; font-weight: 400; line-height: 16px; word-wrap: break-word">BPM</div>
+                  </div>
+                </div>
+                <!-- Divider -->
+                <div style="width: 0.99px; height: 39.99px; position: relative; background: rgba(0, 0, 0, 0.08)"></div>
+                <!-- Stat 2: HRV -->
+                <div style="width: 45.86px; height: 51.97px; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 3.99px; display: inline-flex">
+                  <div style="align-self: stretch; height: 31.99px; justify-content: center; align-items: center; gap: 6px; display: inline-flex">
+                    <div style="width: 15.99px; height: 15.99px; position: relative; overflow: hidden; color: #0328A1; display: flex; align-items: center; justify-content: center;">
+                      <i class="fa-solid fa-wave-square" style="font-size: 14px;"></i>
+                    </div>
+                    <div style="width: 25.87px; height: 31.99px; position: relative">
+                      <div style="left: -1px; top: -3.20px; position: absolute; text-align: center; color: #1A1A1A; font-size: 24px; font-family: Inter; font-weight: 400; line-height: 32px; word-wrap: break-word" id="bio-hrv">72</div>
+                    </div>
+                  </div>
+                  <div style="align-self: stretch; height: 15.99px; position: relative">
+                    <div style="left: 11.34px; top: -1.20px; position: absolute; text-align: center; color: #6B7280; font-size: 12px; font-family: Inter; font-weight: 400; line-height: 16px; word-wrap: break-word">HRV</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="page" id="page-scent">
+        <div style="width: 100%; min-height: 1060px; position: relative; padding-bottom: 30px;">
+          
+          <!-- Scent Control Headers -->
+          <div style="left: 16px; top: 50px; position: absolute; color: #90A1B9; font-size: 11px; font-family: DM Sans; font-weight: 500; text-transform: uppercase; line-height: 16.50px; letter-spacing: 1.65px; word-wrap: break-word">
+            Scent Control
+          </div>
+          <div style="width: 350px; height: 29px; padding-top: 2px; left: 16px; top: 67px; position: absolute; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+            <div style="color: #1D293D; font-size: 22px; font-family: DM Sans; font-weight: 600; line-height: 26.40px; word-wrap: break-word">AETHER Pendant</div>
+          </div>
+          
+          <!-- Connected Status Badge -->
+          <div style="width: 99.66px; height: 30.39px; padding-left: 12px; padding-right: 12px; padding-top: 6px; padding-bottom: 6px; left: 277px; top: 62px; position: absolute; background: rgba(63, 99, 247, 0.10); border-radius: 40265300px; outline: 1.20px rgba(63, 99, 247, 0.30) solid; outline-offset: -1.20px; justify-content: flex-start; align-items: center; gap: 7.99px; display: inline-flex" id="scent-device-status-badge">
+            <div style="width: 7.99px; height: 7.99px; position: relative; opacity: 0.56; background: #3F63F7; border-radius: 40265300px"></div>
+            <div style="width: 57.28px; height: 15.99px; position: relative">
+              <div style="left: 0px; top: -1.20px; position: absolute; color: #3F63F7; font-size: 12px; font-family: Inter; font-weight: 400; line-height: 16px; word-wrap: break-word" id="scent-device-status">Connected</div>
+            </div>
+          </div>
+
+          <!-- Device Status Card (Scent Page Version) -->
+          <div style="width: 363px; height: 269px; left: 15px; top: 105px; position: absolute; background: white; box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.25); border-radius: 20px; border: 1.20px rgba(0, 0, 0, 0.08) solid"></div>
+          <!-- Device Image Backdrop -->
+          <div style="width: 142px; height: 153px; left: 41px; top: 150px; position: absolute; background: linear-gradient(180deg, #2C2A2A 0%, rgba(63, 99, 247, 0.24) 100%); border-radius: 5px"></div>
+          <div style="width: 328.42px; left: 28px; top: 118px; position: absolute; color: #6B7280; font-size: 14px; font-family: Inter; font-weight: 500; line-height: 20px; word-wrap: break-word">Device Status</div>
+          <!-- Product image -->
+          <img style="width: 118px; height: 147px; left: 53px; top: 153px; position: absolute" src="assets/gambar device.png" alt="Aether Pendant" />
+
+          <!-- Dynamic Info Rows -->
+          <!-- Row 1: Device Name -->
+          <div style="width: 154px; height: 45px; left: 195px; top: 153px; position: absolute; background: white; box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.06); border-radius: 6px; border: 0.50px rgba(0, 0, 0, 0.11) solid"></div>
+          <div style="left: 240px; top: 157px; position: absolute; color: #3F63F7; font-size: 13px; font-family: Inter; font-weight: 400; line-height: 12px; word-wrap: break-word">
+            Aether Necklace <br/>Athena
+          </div>
+          <!-- Row 2: Battery -->
+          <div style="width: 154px; height: 45px; left: 195px; top: 204px; position: absolute; background: white; box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.06); border-radius: 6px; border: 0.50px rgba(0, 0, 0, 0.11) solid"></div>
+          <!-- Row 3: Active Scent -->
+          <div style="width: 154px; height: 45px; left: 196px; top: 256px; position: absolute; background: white; box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.06); border-radius: 6px; border: 0.50px rgba(0, 0, 0, 0.11) solid"></div>
+
+          <!-- Icons on top of rows -->
+          <div style="width: 30px; height: 30px; left: 201px; top: 161px; position: absolute; background: linear-gradient(135deg, #3F63F7 0%, #3B5FF1 7%, #375BEA 14%, #3356E4 21%, #2E52DE 29%, #2A4ED8 36%, #264AD1 43%, #2246CB 50%, #1E42C5 57%, #1A3DBF 64%, #1539B9 71%, #1135B3 79%, #0C31AD 86%, #072CA7 93%, #0328A1 100%); border-radius: 40265300px; display: flex; align-items: center; justify-content: center;">
+            <img style="width: 23px; height: 25px; object-fit: contain;" src="assets/icon device.png" alt="Device Icon" />
+          </div>
+          <div style="width: 30px; height: 30px; left: 201px; top: 212px; position: absolute; background: linear-gradient(135deg, #3F63F7 0%, #3B5FF1 7%, #375BEA 14%, #3356E4 21%, #2E52DE 29%, #2A4ED8 36%, #264AD1 43%, #2246CB 50%, #1E42C5 57%, #1A3DBF 64%, #1539B9 71%, #1135B3 79%, #0C31AD 86%, #072CA7 93%, #0328A1 100%); border-radius: 40265300px; display: flex; align-items: center; justify-content: center; color: white;">
+            <i class="fa-solid fa-battery-full" style="font-size: 14px;"></i>
+          </div>
+          <div style="width: 30px; height: 30px; left: 201px; top: 263px; position: absolute; background: linear-gradient(135deg, #3F63F7 0%, #3B5FF1 7%, #375BEA 14%, #3356E4 21%, #2E52DE 29%, #2A4ED8 36%, #264AD1 43%, #2246CB 50%, #1E42C5 57%, #1A3DBF 64%, #1539B9 71%, #1135B3 79%, #0C31AD 86%, #072CA7 93%, #0328A1 100%); border-radius: 40265300px; justify-content: center; align-items: center; display: inline-flex; color: white;">
+            <i class="fa-solid fa-droplet" style="font-size: 14px;"></i>
+          </div>
+
+          <!-- Dynamic Values -->
+          <div style="left: 240px; top: 205px; position: absolute; color: #3F63F7; font-size: 20px; font-family: Inter; font-weight: 400; line-height: 28px; word-wrap: break-word" id="scent-device-battery-text">100%</div>
+          <div style="width: 48.69px; height: 15.99px; left: 240px; top: 232.99px; position: absolute">
+            <div style="left: 2.81px; top: -4.50px; position: absolute; color: #6B7280; font-size: 10px; font-family: Inter; font-weight: 400; line-height: 16px; word-wrap: break-word">Battery</div>
+          </div>
+          <div style="left: 240px; top: 180px; position: absolute; color: #6B7280; font-size: 10px; font-family: Inter; font-weight: 400; line-height: 16px; word-wrap: break-word">Device</div>
+          <div style="left: 240.19px; top: 257px; position: absolute; color: #3F63F7; font-size: 15px; font-family: Inter; font-weight: 400; line-height: 28px; word-wrap: break-word" id="scent-device-scent-text">Lavender</div>
+          <div style="left: 240px; top: 277.49px; position: absolute; color: #6B7280; font-size: 10px; font-family: Inter; font-weight: 400; line-height: 16px; word-wrap: break-word">Change Scent</div>
+
+          <!-- Spray Now Button -->
+          <div style="width: 320.44px; height: 36px; left: 36px; top: 312px; position: absolute; background: linear-gradient(90deg, #3F63F7 0%, #3B5FF1 7%, #375BEA 14%, #3356E4 21%, #2E52DE 29%, #2A4ED8 36%, #264AD1 43%, #2246CB 50%, #1E42C5 57%, #1A3DBF 64%, #1539B9 71%, #1135B3 79%, #0C31AD 86%, #072CA7 93%, #0328A1 100%); box-shadow: 0px 4px 12px rgba(63, 99, 247, 0.25); border-radius: 14px; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 8px;" id="btn-scent-spray">
+            <i class="fa-solid fa-wind" style="color: white; font-size: 13px;"></i>
+            <div style="text-align: center; color: white; font-size: 14px; font-family: Inter; font-weight: 500; line-height: 20px; word-wrap: break-word">Spray Now</div>
+          </div>
+
+          <!-- Main Scent Controller Card -->
+          <div style="width: 350px; height: 308px; left: 22px; top: 384px; position: absolute; background: white; box-shadow: 0px 1px 4px rgba(0, 0, 0, 0.04), 0px 2px 20px rgba(63, 99, 247, 0.08); border-radius: 16px; flex-direction: column; justify-content: flex-start; align-items: center; display: inline-flex">
+            
+            <!-- Circular Olfactory Animation Core -->
+            <div style="width: 144px; height: 144px; position: relative; margin-top: 28px;">
+              <!-- Outer Glow base -->
+              <div style="width: 144px; height: 144px; left: 0px; top: 0px; position: absolute; background: linear-gradient(135deg, #F8FAFF 0%, #EEF2FF 100%); box-shadow: 0px 1px 0px rgba(255, 255, 255, 0.90) inset, 0px 8px 40px rgba(63, 99, 247, 0.18); border-radius: 50%"></div>
+              <!-- Glow outline circle (Updates dynamic color) -->
+              <div style="width: 144px; height: 144px; left: 0px; top: 0px; position: absolute; background: linear-gradient(135deg, #3F63F7 0%, #0328A1 100%); border-radius: 50%" id="scent-glow-core"></div>
+              <!-- Inner backdrop circle -->
+              <div style="width: 112px; height: 112px; left: 16px; top: 16px; position: absolute; background: linear-gradient(145deg, white 0%, #F0F5FF 100%); box-shadow: 0px 4px 16px rgba(63, 99, 247, 0.10), 0px 2px 8px rgba(63, 99, 247, 0.12) inset; border-radius: 50%; justify-content: center; align-items: center; display: inline-flex">
+                <!-- Center active cartridge color bubble & icon -->
+                <div style="width: 40px; height: 40px; background: linear-gradient(135deg, rgba(167, 139, 250, 0.80) 0%, #A78BFA 100%); box-shadow: 0px 4px 16px rgba(167, 139, 250, 0.38); border-radius: 50%; justify-content: center; align-items: center; display: flex;" id="scent-glow-icon-container">
+                  <i class="fa-solid fa-droplet" style="color: white; font-size: 16px;"></i>
+                </div>
+              </div>
+              
+              <!-- Ticks around the core -->
+              <div style="width: 6px; height: 6px; left: 69px; top: 132.36px; position: absolute; background: linear-gradient(135deg, #3F63F7 0%, #0328A1 100%); border-radius: 50%"></div>
+              <div style="width: 6px; height: 6px; left: 113.80px; top: 113.80px; position: absolute; background: #E2E8F0; border-radius: 50%"></div>
+              <div style="width: 6px; height: 6px; left: 132.36px; top: 69px; position: absolute; background: linear-gradient(135deg, #3F63F7 0%, #0328A1 100%); border-radius: 50%"></div>
+              <div style="width: 6px; height: 6px; left: 113.80px; top: 24.19px; position: absolute; background: #E2E8F0; border-radius: 50%"></div>
+              <div style="width: 6px; height: 6px; left: 69px; top: 5.63px; position: absolute; background: linear-gradient(135deg, #3F63F7 0%, #0328A1 100%); border-radius: 50%"></div>
+              <div style="width: 6px; height: 6px; left: 24.19px; top: 24.19px; position: absolute; background: #E2E8F0; border-radius: 50%"></div>
+              <div style="width: 6px; height: 6px; left: 5.63px; top: 69px; position: absolute; background: linear-gradient(135deg, #3F63F7 0%, #0328A1 100%); border-radius: 50%"></div>
+              <div style="width: 6px; height: 6px; left: 24.19px; top: 113.80px; position: absolute; background: #E2E8F0; border-radius: 50%"></div>
+
+              <!-- Interactive Scent Dispersion Particle Canvas -->
+              <canvas id="scentDispersionCanvas" style="position: absolute; left: -103px; top: -28px; width: 350px; height: 200px; pointer-events: none; z-index: 10;"></canvas>
+            </div>
+
+            <!-- Active Cartridge Description -->
+            <div style="width: 100%; padding-top: 16px; flex-direction: column; justify-content: flex-start; align-items: center; display: flex">
+              <div style="text-align: center; color: #1D293D; font-size: 14px; font-family: DM Sans; font-weight: 600; line-height: 20px; letter-spacing: 0.35px; word-wrap: break-word" id="scent-wave-name">Lavender</div>
+              <div style="text-align: center; color: #90A1B9; font-size: 12px; font-family: DM Sans; font-weight: 400; line-height: 16px; word-wrap: break-word" id="scent-cartridge-level-name">Catridges 1</div>
+            </div>
+
+            <!-- Interactive Intensity Slider -->
+            <div style="width: 331px; height: 56px; padding-top: 16px; padding-left: 24px; padding-right: 24px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+              <div style="align-self: stretch; height: 16px; justify-content: space-between; align-items: flex-start; display: inline-flex">
+                <div style="width: 48px; align-self: stretch; position: relative">
+                  <div style="left: -0.11px; top: 0px; position: absolute; color: #90A1B9; font-size: 12px; font-family: DM Sans; font-weight: 400; line-height: 16px; word-wrap: break-word">Intensity</div>
+                </div>
+                <div style="color: #3F63F7; font-size: 12px; font-family: DM Sans; font-weight: 500; line-height: 16px; word-wrap: break-word" id="intensity-val">65%</div>
+              </div>
+              <div style="width: 283px; height: 24px; padding-top: 8px; position: relative; justify-content: flex-start; align-items: center; display: inline-flex">
+                <div style="flex: 1 1 0; height: 6px; position: relative; background: #E2E8F0; border-radius: 33554400px">
+                  <div style="width: 184px; height: 6px; left: -0.02px; top: 0px; position: absolute; background: linear-gradient(90deg, #3F63F7 0%, #0328A1 100%); border-radius: 33554400px" id="scent-intensity-bar"></div>
+                </div>
+                <!-- Invisible native input slider over lay -->
+                <input type="range" id="scent-intensity-slider" min="0" max="100" value="65" style="position: absolute; left: 0; top: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer; z-index: 15;">
+                <div style="width: 16px; height: 16px; left: 173.55px; top: 8px; position: absolute; background: linear-gradient(135deg, #3F63F7 0%, #0328A1 100%); box-shadow: 0px 2px 8px rgba(63, 99, 247, 0.40); border-radius: 33554400px; pointer-events: none;" id="scent-intensity-thumb"></div>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Fragrance Cartridges List Section -->
+          <div style="width: 350px; left: 22px; top: 700px; position: absolute; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+            <div style="align-self: stretch; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+              <div style="color: #90A1B9; font-size: 10px; font-family: DM Sans; font-weight: 500; text-transform: uppercase; line-height: 15px; letter-spacing: 1.50px; word-wrap: break-word">Fragrance Cartridges</div>
+            </div>
+            <div style="align-self: stretch; padding-top: 12px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+              <div style="align-self: stretch; display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; padding-bottom: 8px;">
+                
+                <!-- Cartridge 1: Lavender -->
+                <div class="cartridge-card active" data-scent="Lavender">
+                  <div style="width: 32px; height: 32px; background: linear-gradient(135deg, rgba(167, 139, 250, 0.50) 0%, #A78BFA 100%); box-shadow: 0px 4px 12px rgba(167, 139, 250, 0.31); border-radius: 50%;"></div>
+                  <div class="cartridge-name">Lavender</div>
+                  <div style="width: 32px; height: 2px; background: #F1F5F9; border-radius: 33554400px; display: flex; overflow: hidden;">
+                    <div style="width: 26px; height: 2px; background: linear-gradient(90deg, #3F63F7 0%, #0328A1 100%); border-radius: 33554400px;"></div>
+                  </div>
+                </div>
+
+                <!-- Cartridge 2: Vanilla -->
+                <div class="cartridge-card" data-scent="Vanilla">
+                  <div style="width: 32px; height: 32px; background: linear-gradient(135deg, rgba(52, 211, 153, 0.50) 0%, #34D399 100%); border-radius: 50%;"></div>
+                  <div class="cartridge-name">Vanilla</div>
+                  <div style="width: 32px; height: 2px; background: #F1F5F9; border-radius: 33554400px; display: flex; overflow: hidden;">
+                    <div style="width: 19px; height: 2px; background: #94A3B8; border-radius: 33554400px;"></div>
+                  </div>
+                </div>
+
+                <!-- Cartridge 3: Gold -->
+                <div class="cartridge-card" data-scent="Gold">
+                  <div style="width: 32px; height: 32px; background: linear-gradient(135deg, rgba(251, 191, 36, 0.50) 0%, #FBBF24 100%); border-radius: 50%;"></div>
+                  <div class="cartridge-name">Gold</div>
+                  <div style="width: 32px; height: 2px; background: #F1F5F9; border-radius: 33554400px; display: flex; overflow: hidden;">
+                    <div style="width: 14px; height: 2px; background: #94A3B8; border-radius: 33554400px;"></div>
+                  </div>
+                </div>
+
+                <!-- Cartridge 4: Blue -->
+                <div class="cartridge-card" data-scent="Blue">
+                  <div style="width: 32px; height: 32px; background: linear-gradient(135deg, rgba(96, 165, 250, 0.50) 0%, #60A5FA 100%); border-radius: 50%;"></div>
+                  <div class="cartridge-name">Blue</div>
+                  <div style="width: 32px; height: 2px; background: #F1F5F9; border-radius: 33554400px; display: flex; overflow: hidden;">
+                    <div style="width: 29px; height: 2px; background: #94A3B8; border-radius: 33554400px;"></div>
+                  </div>
+                </div>
+
+                <!-- Cartridge 5: Energy -->
+                <div class="cartridge-card" data-scent="Energy">
+                  <div style="width: 32px; height: 32px; background: linear-gradient(135deg, rgba(249, 115, 22, 0.50) 0%, #F97316 100%); border-radius: 50%;"></div>
+                  <div class="cartridge-name">Energy</div>
+                  <div style="width: 32px; height: 2px; background: #F1F5F9; border-radius: 33554400px; display: flex; overflow: hidden;">
+                    <div style="width: 10px; height: 2px; background: #94A3B8; border-radius: 33554400px;"></div>
+                  </div>
+                </div>
+
+                <!-- Cartridge 6: Earth -->
+                <div class="cartridge-card" data-scent="Earth">
+                  <div style="width: 32px; height: 32px; background: linear-gradient(135deg, rgba(146, 64, 14, 0.50) 0%, #92400E 100%); border-radius: 50%;"></div>
+                  <div class="cartridge-name">Earth</div>
+                  <div style="width: 32px; height: 2px; background: #F1F5F9; border-radius: 33554400px; display: flex; overflow: hidden;">
+                    <div style="width: 22px; height: 2px; background: #94A3B8; border-radius: 33554400px;"></div>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </div>
+
+          <!-- AQI Sync Card -->
+          <div style="width: 350px; padding: 16px; left: 22px; top: 925px; position: absolute; background: white; box-shadow: 0px 2px 12px rgba(0, 0, 0, 0.05); border-radius: 16px; justify-content: space-between; align-items: center; display: inline-flex">
+            <div style="justify-content: flex-start; align-items: center; gap: 12px; display: flex">
+              <div style="width: 35.78px; height: 36px; background: rgba(63, 99, 247, 0.10); border-radius: 20px; justify-content: center; align-items: center; display: flex; color: #3F63F7;">
+                <i class="fa-solid fa-wind" style="font-size: 14px;"></i>
+              </div>
+              <div style="flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+                <div style="color: #1D293D; font-size: 14px; font-family: DM Sans; font-weight: 500; line-height: 20px; word-wrap: break-word">AQI Sync</div>
+                <div style="color: #90A1B9; font-size: 12px; font-family: DM Sans; font-weight: 400; line-height: 16px; word-wrap: break-word">Auto-adjust based on air quality index</div>
+              </div>
+            </div>
+            <!-- Interactive Switch -->
+            <label class="switch-toggle">
+              <input type="checkbox" id="aqi-sync-toggle" checked>
+              <span class="switch-slider"></span>
+            </label>
+          </div>
+
+          <!-- Location-Based Scent Card -->
+          <div style="width: 350px; padding: 16px; left: 22px; top: 1010px; position: absolute; background: white; box-shadow: 0px 2px 12px rgba(0, 0, 0, 0.05); border-radius: 16px; justify-content: space-between; align-items: center; display: inline-flex">
+            <div style="justify-content: flex-start; align-items: center; gap: 12px; display: flex">
+              <div style="width: 36px; height: 36px; background: #F8FAFC; border-radius: 20px; justify-content: center; align-items: center; display: flex; color: #94A3B8;">
+                <i class="fa-solid fa-location-dot" style="font-size: 14px;"></i>
+              </div>
+              <div style="flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+                <div style="color: #1D293D; font-size: 14px; font-family: DM Sans; font-weight: 500; line-height: 20px; word-wrap: break-word">Location-Based Scent</div>
+                <div style="color: #90A1B9; font-size: 12px; font-family: DM Sans; font-weight: 400; line-height: 16px; word-wrap: break-word">Change scent profile by location</div>
+              </div>
+            </div>
+            <!-- Interactive Switch -->
+            <label class="switch-toggle">
+              <input type="checkbox" id="location-scent-toggle">
+              <span class="switch-slider"></span>
+            </label>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Page 3: Analytics (Discovery) -->
+      <div class="page" id="page-analytics">
+        <div style="width: 100%; min-height: 1090px; position: relative; padding-bottom: 30px;">
+          
+          <!-- Headers -->
+          <div style="left: 16px; top: 50px; position: absolute; color: #90A1B9; font-size: 11px; font-family: DM Sans; font-weight: 500; text-transform: uppercase; line-height: 16.50px; letter-spacing: 1.65px; word-wrap: break-word">Explore</div>
+          <div style="width: 350px; height: 29px; padding-top: 2px; left: 16px; top: 67px; position: absolute; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+            <div style="color: #1D293D; font-size: 22px; font-family: DM Sans; font-weight: 600; line-height: 26.40px; word-wrap: break-word">Discovery</div>
+          </div>
+
+          <!-- Weekly Stress Reduction Card -->
+          <div style="width: 350px; padding: 16px; left: 16px; top: 101px; position: absolute; background: white; box-shadow: 0px 1px 4px rgba(0, 0, 0, 0.04), 0px 2px 20px rgba(63, 99, 247, 0.08); border-radius: 16px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+            <div style="align-self: stretch; justify-content: space-between; align-items: center; display: inline-flex">
+              <div style="width: 168px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+                <div style="align-self: stretch; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+                  <div style="color: #90A1B9; font-size: 10px; font-family: DM Sans; font-weight: 500; text-transform: uppercase; line-height: 15px; letter-spacing: 1.50px; word-wrap: break-word">Your Emotion AI Insights</div>
+                </div>
+                <div style="align-self: stretch; height: 22px; padding-top: 2px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+                  <div style="color: #1D293D; font-size: 14px; font-family: DM Sans; font-weight: 600; line-height: 20px; word-wrap: break-word">Weekly Stress Reduction</div>
+                </div>
+              </div>
+              <div style="padding-left: 10px; padding-right: 10px; padding-top: 4px; padding-bottom: 4px; background: rgba(63, 99, 247, 0.08); border-radius: 33554400px; justify-content: flex-start; align-items: center; gap: 4px; display: flex">
+                <div style="width: 10px; height: 10px; position: relative; overflow: hidden; display: flex; align-items: center; justify-content: center; color: #3F63F7;">
+                  <i class="fa-solid fa-arrow-trend-up" style="font-size: 8px;"></i>
+                </div>
+                <div style="color: #3F63F7; font-size: 12px; font-family: DM Sans; font-weight: 600; line-height: 16px; word-wrap: break-word">+34%</div>
+              </div>
+            </div>
+            <div style="width: 299px; height: 104px; padding-top: 4px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+              <div style="align-self: stretch; height: 100px; position: relative; overflow: hidden">
+                <div style="left: 41.57px; top: 75.39px; position: absolute; text-align: center; color: #9CA3AF; font-size: 9px; font-family: Inter; font-weight: 400; word-wrap: break-word">Mon</div>
+                <div style="left: 81.21px; top: 75.39px; position: absolute; text-align: center; color: #9CA3AF; font-size: 9px; font-family: Inter; font-weight: 400; word-wrap: break-word">Tue</div>
+                <div style="left: 117.86px; top: 75.39px; position: absolute; text-align: center; color: #9CA3AF; font-size: 9px; font-family: Inter; font-weight: 400; word-wrap: break-word">Wed</div>
+                <div style="left: 157px; top: 75.39px; position: absolute; text-align: center; color: #9CA3AF; font-size: 9px; font-family: Inter; font-weight: 400; word-wrap: break-word">Thu</div>
+                <div style="left: 198.14px; top: 75.39px; position: absolute; text-align: center; color: #9CA3AF; font-size: 9px; font-family: Inter; font-weight: 400; word-wrap: break-word">Fri</div>
+                <div style="left: 234.29px; top: 75.39px; position: absolute; text-align: center; color: #9CA3AF; font-size: 9px; font-family: Inter; font-weight: 400; word-wrap: break-word">Sat</div>
+                <div style="left: 271.43px; top: 75.39px; position: absolute; text-align: center; color: #9CA3AF; font-size: 9px; font-family: Inter; font-weight: 400; word-wrap: break-word">Sun</div>
+                <div style="left: 18px; top: 64.20px; position: absolute; text-align: right; color: #9CA3AF; font-size: 9px; font-family: Inter; font-weight: 400; word-wrap: break-word">0</div>
+                <div style="left: 12px; top: 31.20px; position: absolute; text-align: right; color: #9CA3AF; font-size: 9px; font-family: Inter; font-weight: 400; word-wrap: break-word">30</div>
+                <div style="left: 12px; top: 0.95px; position: absolute; text-align: right; color: #9CA3AF; font-size: 9px; font-family: Inter; font-weight: 400; word-wrap: break-word">60</div>
+                <div style="width: 14px; height: 19.80px; left: 44px; top: 50.20px; position: absolute; background: rgba(63, 99, 247, 0.20)"></div>
+                <div style="width: 14px; height: 35.20px; left: 82.14px; top: 34.80px; position: absolute; background: rgba(63, 99, 247, 0.20)"></div>
+                <div style="width: 14px; height: 29.70px; left: 120.29px; top: 40.30px; position: absolute; background: rgba(63, 99, 247, 0.20)"></div>
+                <div style="width: 14px; height: 49.50px; left: 158.43px; top: 20.50px; position: absolute; background: rgba(63, 99, 247, 0.20)"></div>
+                <div style="width: 14px; height: 41.80px; left: 196.57px; top: 28.20px; position: absolute; background: rgba(63, 99, 247, 0.20)"></div>
+                <div style="width: 14px; height: 57.20px; left: 234.71px; top: 12.80px; position: absolute; background: linear-gradient(180deg, #3F63F7 0%, #0328A1 100%)"></div>
+                <div style="width: 14px; height: 45.10px; left: 272.86px; top: 24.90px; position: absolute; background: rgba(63, 99, 247, 0.20)"></div>
+              </div>
+            </div>
+            <div style="width: 318px; height: 19px; padding-top: 4px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+              <div style="color: #90A1B9; font-size: 10px; font-family: DM Sans; font-weight: 400; line-height: 15px; word-wrap: break-word">Best day: Saturday · Avg reduction 36% this week</div>
+            </div>
+          </div>
+
+          <!-- Sanctuary Circle Section -->
+          <div style="width: 350px; left: 16px; top: 306px; position: absolute; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+            <div style="align-self: stretch; justify-content: flex-start; align-items: center; gap: 8px; display: inline-flex">
+              <div style="width: 12px; height: 12px; position: relative; overflow: hidden; display: flex; align-items: center; justify-content: center; color: #90A1B9;">
+                <i class="fa-solid fa-book-open" style="font-size: 10px;"></i>
+              </div>
+              <div style="width: 250px; height: 15px; position: relative">
+                <div style="left: 0.01px; top: 0px; position: absolute; color: #90A1B9; font-size: 10px; font-family: DM Sans; font-weight: 500; text-transform: uppercase; line-height: 15px; letter-spacing: 1.50px; word-wrap: break-word">Sanctuary Circle</div>
+              </div>
+            </div>
+            <div style="align-self: stretch; padding-top: 12px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+              <div style="align-self: stretch; height: 178px; padding-bottom: 4px; overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: none; justify-content: flex-start; align-items: flex-start; gap: 12px; display: inline-flex" id="articles-list-container">
+                <!-- Dynamically loaded articles render here -->
+              </div>
+            </div>
+          </div>
+
+          <!-- Explore Our New Product Section -->
+          <div style="width: 12px; height: 12px; left: 16.07px; top: 548px; position: absolute; overflow: hidden; display: flex; align-items: center; justify-content: center; color: #90A1B9;">
+            <i class="fa-solid fa-bag-shopping" style="font-size: 10px;"></i>
+          </div>
+          <div style="width: 250px; left: 32px; top: 546px; position: absolute; color: #90A1B9; font-size: 10px; font-family: DM Sans; font-weight: 500; text-transform: uppercase; line-height: 15px; letter-spacing: 1.50px; word-wrap: break-word">Explore Our New Product</div>
+
+          <!-- Product Card 1 -->
+          <div style="width: 331px; height: 105px; left: 26px; top: 572px; position: absolute; background: white; border-radius: 16px; box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.04); overflow: hidden;">
+            <img style="width: 48px; height: 60px; left: 13px; top: 9px; position: absolute; object-fit: contain;" src="assets/gambar device.png" alt="Aether Pendant" />
+            <div style="left: 70px; top: 14px; position: absolute; color: #90A1B9; font-size: 8px; font-family: DM Sans; font-weight: 500; line-height: 15px; word-wrap: break-word">Necklace</div>
+            <div style="width: 144px; height: 36px; left: 69px; top: 25px; position: absolute; color: #3F63F7; font-size: 13px; font-family: Inter; font-weight: 400; line-height: 14px; word-wrap: break-word">Aether Necklace <br/>Athena</div>
+            
+            <!-- Stars rating -->
+            <div style="left: 69px; top: 54.51px; position: absolute; justify-content: flex-start; align-items: flex-start; display: inline-flex; color: #F59E0B; gap: 1px;">
+              <i class="fa-solid fa-star" style="font-size: 8px;"></i>
+              <i class="fa-solid fa-star" style="font-size: 8px;"></i>
+              <i class="fa-solid fa-star" style="font-size: 8px;"></i>
+              <i class="fa-solid fa-star" style="font-size: 8px;"></i>
+              <i class="fa-solid fa-star" style="font-size: 8px;"></i>
+              <span style="color: #90A1B9; font-size: 10px; font-family: DM Sans; font-weight: 500; line-height: 15px; margin-left: 4px; top: -4px; position: relative;">4.8</span>
+            </div>
+            
+            <div style="left: 268px; top: 32px; position: absolute; color: #1D293D; font-size: 14px; font-family: DM Sans; font-weight: 700; line-height: 20px; word-wrap: break-word">RM909</div>
+            
+            <!-- Add to Cart Button -->
+            <div class="btn-add-to-cart" style="width: 294px; height: 28px; left: 18px; top: 72px; position: absolute; background: linear-gradient(90deg, #3F63F7 0%, #0328A1 100%); border-radius: 20px; display: flex; align-items: center; justify-content: center; gap: 4px; cursor: pointer; color: white; font-family: DM Sans; font-size: 12px; font-weight: 600;">
+              <span>+</span>
+              <span>Add to Cart</span>
+            </div>
+          </div>
+
+          <!-- Product Card 2 -->
+          <div style="width: 331px; height: 105px; left: 26px; top: 692px; position: absolute; background: white; border-radius: 16px; box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.04); overflow: hidden;">
+            <img style="width: 48px; height: 60px; left: 13px; top: 9px; position: absolute; object-fit: contain;" src="assets/gambar device.png" alt="Aether Pendant" />
+            <div style="left: 70px; top: 14px; position: absolute; color: #90A1B9; font-size: 8px; font-family: DM Sans; font-weight: 500; line-height: 15px; word-wrap: break-word">Necklace</div>
+            <div style="width: 144px; height: 36px; left: 69px; top: 25px; position: absolute; color: #3F63F7; font-size: 13px; font-family: Inter; font-weight: 400; line-height: 14px; word-wrap: break-word">Aether Necklace <br/>Athena</div>
+            
+            <!-- Stars rating -->
+            <div style="left: 69px; top: 54.51px; position: absolute; justify-content: flex-start; align-items: flex-start; display: inline-flex; color: #F59E0B; gap: 1px;">
+              <i class="fa-solid fa-star" style="font-size: 8px;"></i>
+              <i class="fa-solid fa-star" style="font-size: 8px;"></i>
+              <i class="fa-solid fa-star" style="font-size: 8px;"></i>
+              <i class="fa-solid fa-star" style="font-size: 8px;"></i>
+              <i class="fa-solid fa-star" style="font-size: 8px;"></i>
+              <span style="color: #90A1B9; font-size: 10px; font-family: DM Sans; font-weight: 500; line-height: 15px; margin-left: 4px; top: -4px; position: relative;">4.8</span>
+            </div>
+            
+            <div style="left: 268px; top: 32px; position: absolute; color: #1D293D; font-size: 14px; font-family: DM Sans; font-weight: 700; line-height: 20px; word-wrap: break-word">RM909</div>
+            
+            <!-- Add to Cart Button -->
+            <div class="btn-add-to-cart" style="width: 294px; height: 28px; left: 18px; top: 72px; position: absolute; background: linear-gradient(90deg, #3F63F7 0%, #0328A1 100%); border-radius: 20px; display: flex; align-items: center; justify-content: center; gap: 4px; cursor: pointer; color: white; font-family: DM Sans; font-size: 12px; font-weight: 600;">
+              <span>+</span>
+              <span>Add to Cart</span>
+            </div>
+          </div>
+
+          <!-- Product Card 3 -->
+          <div style="width: 331px; height: 105px; left: 25px; top: 812px; position: absolute; background: white; border-radius: 16px; box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.04); overflow: hidden;">
+            <img style="width: 48px; height: 60px; left: 13px; top: 9px; position: absolute; object-fit: contain;" src="assets/gambar device.png" alt="Aether Pendant" />
+            <div style="left: 70px; top: 14px; position: absolute; color: #90A1B9; font-size: 8px; font-family: DM Sans; font-weight: 500; line-height: 15px; word-wrap: break-word">Necklace</div>
+            <div style="width: 144px; height: 36px; left: 69px; top: 25px; position: absolute; color: #3F63F7; font-size: 13px; font-family: Inter; font-weight: 400; line-height: 14px; word-wrap: break-word">Aether Necklace <br/>Athena</div>
+            
+            <!-- Stars rating -->
+            <div style="left: 69px; top: 54.51px; position: absolute; justify-content: flex-start; align-items: flex-start; display: inline-flex; color: #F59E0B; gap: 1px;">
+              <i class="fa-solid fa-star" style="font-size: 8px;"></i>
+              <i class="fa-solid fa-star" style="font-size: 8px;"></i>
+              <i class="fa-solid fa-star" style="font-size: 8px;"></i>
+              <i class="fa-solid fa-star" style="font-size: 8px;"></i>
+              <i class="fa-solid fa-star" style="font-size: 8px;"></i>
+              <span style="color: #90A1B9; font-size: 10px; font-family: DM Sans; font-weight: 500; line-height: 15px; margin-left: 4px; top: -4px; position: relative;">4.8</span>
+            </div>
+            
+            <div style="left: 268px; top: 32px; position: absolute; color: #1D293D; font-size: 14px; font-family: DM Sans; font-weight: 700; line-height: 20px; word-wrap: break-word">RM909</div>
+            
+            <!-- Add to Cart Button -->
+            <div class="btn-add-to-cart" style="width: 294px; height: 28px; left: 18px; top: 72px; position: absolute; background: linear-gradient(90deg, #3F63F7 0%, #0328A1 100%); border-radius: 20px; display: flex; align-items: center; justify-content: center; gap: 4px; cursor: pointer; color: white; font-family: DM Sans; font-size: 12px; font-weight: 600;">
+              <span>+</span>
+              <span>Add to Cart</span>
+            </div>
+          </div>
+
+
+        </div>
+      </div>
+
+      <!-- Page 4: Circle (Profile / Loyalty) -->
+      <div class="page" id="page-circle">
+        <div class="page-content">
+          
+          <div class="profile-header-card">
+            <img src="assets/avatar.png" alt="User Avatar" class="profile-avatar">
+            <div class="profile-meta">
+              <h2 id="profile-name">Aria Chen</h2>
+              <p id="profile-email">aria.chen@email.com</p>
+              <span class="badge-tier"><i class="fa-solid fa-star"></i> AETHER Luxe Member</span>
+            </div>
+          </div>
+
+          <!-- Loyalty card -->
+          <div class="loyalty-card">
+            <div class="loyalty-header">
+              <div>
+                <span class="lbl">AETHER LUXE LOYALTY</span>
+                <h2 id="loyalty-points">4,820</h2>
+                <p class="points-lbl">points available</p>
+              </div>
+              <span class="tier-icon">Platinum</span>
+            </div>
+            
+            <div class="loyalty-progress-container">
+              <div class="prog-bar-wrapper">
+                <div class="prog-bar-fill" style="width: 80%"></div>
+              </div>
+              <div class="prog-lbls">
+                <span>Next tier: Diamond</span>
+                <span class="pull-right">4,820 / 6,000</span>
+              </div>
+            </div>
+
+            <div class="loyalty-actions">
+              <button class="btn btn-light" id="btn-redeem-points">Redeem 1,000 Poin</button>
+              <button class="btn btn-light" id="btn-view-rewards">View Rewards</button>
+            </div>
+          </div>
+
+          <!-- Achievement Hub link -->
+          <div class="settings-link-card" id="btn-achievement-hub">
+            <div class="icon-wrap color-purple"><i class="fa-solid fa-medal"></i></div>
+            <div class="link-label">
+              <h4>Achievement Hub</h4>
+              <p>Rewards • Global Impact • Badges</p>
+            </div>
+            <i class="fa-solid fa-chevron-right arrow-right"></i>
+          </div>
+
+          <!-- Settings Links list -->
+          <div class="settings-list">
+            <div class="setting-item">
+              <div class="set-icon"><i class="fa-solid fa-sliders"></i></div>
+              <div class="set-label">Device Management</div>
+              <i class="fa-solid fa-chevron-right set-arrow"></i>
+            </div>
+            <div class="setting-item">
+              <div class="set-icon"><i class="fa-solid fa-clock-rotate-left"></i></div>
+              <div class="set-label">Order History</div>
+              <i class="fa-solid fa-chevron-right set-arrow"></i>
+            </div>
+            <div class="setting-item">
+              <div class="set-icon"><i class="fa-solid fa-shield-halved"></i></div>
+              <div class="set-label">Biometric Privacy Settings</div>
+              <i class="fa-solid fa-chevron-right set-arrow"></i>
+            </div>
+            <div class="setting-item">
+              <div class="set-icon"><i class="fa-solid fa-circle-question"></i></div>
+              <div class="set-label">Help Center</div>
+              <i class="fa-solid fa-chevron-right set-arrow"></i>
+            </div>
+          </div>
+
+          <!-- Sign Out -->
+          <button class="btn btn-signout" id="btn-signout"><i class="fa-solid fa-arrow-right-from-bracket"></i> Sign Out</button>
+
+        </div>
+      </div>
+
+      <!-- Page 5: Article Detail (Subpage, outside main tab pages but inside layout) -->
+      <div class="page" id="page-article-detail">
+        <div class="page-content" id="article-detail-content">
+          <!-- Loaded dynamically -->
+        </div>
+      </div>
+
+      <!-- Tab Navigation Bar -->
+      <div class="tab-bar" style="width: 100%; height: 81px; padding-top: 1px; left: 0px; bottom: 0px; position: absolute; background: rgba(255, 255, 255, 0.95); box-shadow: 0px -2px 8px rgba(0, 0, 0, 0.06); border-top: 1px rgba(0, 0, 0, 0.08) solid; flex-direction: row; justify-content: space-around; align-items: center; display: flex; z-index: 997;">
+        <div class="tab-item active" data-target="page-home" style="width: 91px; height: 55px; padding-top: 8px; padding-bottom: 8px; border-radius: 16px; flex-direction: column; justify-content: flex-start; align-items: center; gap: 4px; display: inline-flex; cursor: pointer;">
+          <i class="fa-solid fa-house" style="font-size: 20px;"></i>
+          <span style="font-size: 12px; font-weight: 400; line-height: 16px;">Home</span>
+        </div>
+        <div class="tab-item" data-target="page-scent" style="width: 91px; height: 55px; padding-top: 8px; padding-bottom: 8px; border-radius: 16px; flex-direction: column; justify-content: flex-start; align-items: center; gap: 4px; display: inline-flex; cursor: pointer;">
+          <i class="fa-solid fa-droplet" style="font-size: 20px;"></i>
+          <span style="font-size: 12px; font-weight: 400; line-height: 16px;">Scent</span>
+        </div>
+        <div class="tab-item" data-target="page-analytics" style="width: 91px; height: 55px; padding-top: 8px; padding-bottom: 8px; border-radius: 16px; flex-direction: column; justify-content: flex-start; align-items: center; gap: 4px; display: inline-flex; cursor: pointer;">
+          <i class="fa-solid fa-compass" style="font-size: 20px;"></i>
+          <span style="font-size: 12px; font-weight: 400; line-height: 16px;">Discovery</span>
+        </div>
+        <div class="tab-item" data-target="page-circle" style="width: 91px; height: 55px; padding-top: 8px; padding-bottom: 8px; border-radius: 16px; flex-direction: column; justify-content: flex-start; align-items: center; gap: 4px; display: inline-flex; cursor: pointer;">
+          <i class="fa-solid fa-circle-user" style="font-size: 20px;"></i>
+          <span style="font-size: 12px; font-weight: 400; line-height: 16px;">Circle</span>
+        </div>
+      </div>
+
+    </div> <!-- /main-layout -->
+
+    <!-- Popup Notification Toast -->
+    <div class="toast-notification" id="toast-notif">
+      <i class="fa-solid fa-info-circle" id="toast-icon"></i>
+      <span id="toast-message">Notifikasi</span>
+    </div>
+
+  </div> <!-- /app-viewport -->
+
+  <!-- Javascript Logic -->
+  <script src="app.js"></script>
+</body>
+</html>

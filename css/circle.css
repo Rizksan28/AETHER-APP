@@ -1,0 +1,240 @@
+/* ==========================================================================
+   PAGE: CIRCLE (LOYALTY / PROFILE)
+   ========================================================================== */
+
+.profile-header-card {
+  background: #ffffff;
+  border: 1px solid var(--border-light);
+  border-radius: var(--border-radius-m);
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  box-shadow: 0 4px 6px -1px rgba(0,0,0,0.01);
+}
+
+.profile-avatar {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #ffffff;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+.profile-meta h2 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--text-dark);
+}
+
+.profile-meta p {
+  font-size: 10px;
+  color: var(--text-dark-muted);
+  margin-bottom: 4px;
+}
+
+.badge-tier {
+  font-size: 8px;
+  font-weight: 700;
+  color: var(--primary);
+  background: var(--primary-light);
+  padding: 2px 6px;
+  border-radius: 10px;
+  display: inline-block;
+}
+
+/* Loyalty Points details card */
+.loyalty-card {
+  background: var(--primary-gradient);
+  border-radius: var(--border-radius-m);
+  color: #ffffff;
+  padding: 16px;
+  box-shadow: 0 10px 25px rgba(29, 78, 216, 0.2);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.loyalty-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.loyalty-header .lbl {
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  opacity: 0.8;
+}
+
+.loyalty-header h2 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 26px;
+  font-weight: 800;
+  margin-top: 4px;
+}
+
+.points-lbl {
+  font-size: 9px;
+  opacity: 0.8;
+}
+
+.tier-icon {
+  background: rgba(255, 255, 255, 0.25);
+  border-radius: 12px;
+  padding: 3px 10px;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.loyalty-progress-container {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.prog-bar-wrapper {
+  height: 5px;
+  background: rgba(255, 255, 255, 0.25);
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.prog-bar-fill {
+  height: 100%;
+  background: #ffffff;
+}
+
+.prog-lbls {
+  font-size: 8px;
+  opacity: 0.8;
+}
+
+.loyalty-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 4px;
+}
+
+.btn-light {
+  flex: 1;
+  background: rgba(255, 255, 255, 0.15);
+  color: white;
+  font-size: 10px;
+  padding: 8px;
+  border-radius: 8px;
+  font-weight: 600;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.btn-light:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+/* Settings lists & links */
+.settings-link-card {
+  background: #ffffff;
+  border-radius: 12px;
+  border: 1px solid var(--border-light);
+  padding: 10px 14px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.settings-link-card:hover {
+  background: #f8fafc;
+}
+
+.icon-wrap {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+}
+
+.settings-link-card .link-label {
+  flex: 1;
+}
+
+.settings-link-card h4 {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--text-dark);
+}
+
+.settings-link-card p {
+  font-size: 8px;
+  color: var(--text-dark-muted);
+}
+
+.arrow-right {
+  font-size: 11px;
+  color: var(--text-dark-muted);
+}
+
+/* Settings options list */
+.settings-list {
+  background: #ffffff;
+  border-radius: 12px;
+  border: 1px solid var(--border-light);
+  overflow: hidden;
+}
+
+.setting-item {
+  display: flex;
+  align-items: center;
+  padding: 12px 14px;
+  border-bottom: 1px solid #f1f5f9;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.setting-item:last-child {
+  border-bottom: none;
+}
+
+.setting-item:hover {
+  background: #f8fafc;
+}
+
+.set-icon {
+  font-size: 12px;
+  color: var(--text-dark-muted);
+  width: 24px;
+}
+
+.set-label {
+  flex: 1;
+  font-size: 11px;
+  color: var(--text-dark);
+  font-weight: 500;
+}
+
+.set-arrow {
+  font-size: 10px;
+  color: var(--text-dark-muted);
+}
+
+.btn-signout {
+  width: 100%;
+  background: #ffffff;
+  color: #ef4444;
+  border: 1px solid #fee2e2;
+  font-size: 11px;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.btn-signout:hover {
+  background: #fef2f2;
+}

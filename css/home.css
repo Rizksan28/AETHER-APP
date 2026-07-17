@@ -1,0 +1,198 @@
+/* ==========================================================================
+   PAGE: HOME DASHBOARD
+   ========================================================================== */
+
+.welcome-section h2 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--text-dark);
+}
+
+.welcome-section p {
+  font-size: 11px;
+  color: var(--text-dark-muted);
+}
+
+/* Device Status Card */
+.device-card {
+  background: #ffffff;
+  border-radius: var(--border-radius-m);
+  border: 1px solid var(--border-light);
+  padding: 16px;
+  box-shadow: var(--shadow-premium);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.device-header {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.device-thumb {
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+  background: var(--bg-light);
+  border-radius: 12px;
+  border: 1px solid var(--border-light);
+}
+
+.device-info h4 {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text-dark);
+}
+
+.status-indicator {
+  font-size: 10px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: 2px;
+}
+
+.status-indicator.connected {
+  color: #10b981;
+}
+
+.pulse-dot {
+  width: 6px;
+  height: 6px;
+  background-color: currentColor;
+  border-radius: 50%;
+  display: inline-block;
+  animation: pulse-ring 1.5s infinite;
+}
+
+@keyframes pulse-ring {
+  0% { transform: scale(0.9); opacity: 1; }
+  50% { transform: scale(1.2); opacity: 0.5; }
+  100% { transform: scale(0.9); opacity: 1; }
+}
+
+.device-metrics {
+  display: flex;
+  justify-content: space-between;
+  border-top: 1px solid #f1f5f9;
+  padding-top: 12px;
+}
+
+.metric-item {
+  font-size: 11px;
+  color: var(--text-dark);
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.btn-spray {
+  background: var(--primary-gradient);
+  color: white;
+  width: 100%;
+  font-size: 12px;
+  padding: 10px;
+  border-radius: 10px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(29, 78, 216, 0.15);
+}
+
+.animate-wind {
+  animation: wind-move 2s infinite ease-in-out;
+}
+
+@keyframes wind-move {
+  0%, 100% { transform: translateX(0); }
+  50% { transform: translateX(3px); }
+}
+
+/* Biometrics Card */
+.biometrics-card {
+  background: #ffffff;
+  border-radius: var(--border-radius-m);
+  border: 1px solid var(--border-light);
+  padding: 16px;
+  box-shadow: var(--shadow-premium);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.biometrics-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.biometrics-header h3 {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text-dark);
+}
+
+.badge-calm {
+  background: #d1fae5;
+  color: #065f46;
+  font-size: 9px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 12px;
+}
+
+.chart-container {
+  height: 110px;
+  position: relative;
+}
+
+.biometrics-stats {
+  display: flex;
+  justify-content: space-between;
+  border-top: 1px solid #f1f5f9;
+  padding-top: 12px;
+  gap: 4px;
+}
+
+.bio-stat {
+  flex: 1;
+  text-align: center;
+}
+
+.bio-stat i {
+  font-size: 13px;
+  margin-bottom: 4px;
+}
+
+.bio-val {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--text-dark);
+}
+
+.bio-lbl {
+  font-size: 8px;
+  color: var(--text-dark-muted);
+  margin-top: 2px;
+}
+
+.animate-heartbeat {
+  animation: heartbeat 1s infinite alternate;
+}
+
+@keyframes heartbeat {
+  0% { transform: scale(1); }
+  100% { transform: scale(1.12); }
+}
+
+/* Colors for Icons */
+.color-red { color: #ef4444; }
+.color-green { color: #10b981; }
+.color-blue { color: #3b82f6; }
+.color-purple { color: #8b5cf6; }
+.color-yellow { color: #eab308; }
